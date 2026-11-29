@@ -1,0 +1,1666 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>THE SAARTHI MANTRA · Studio</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Plus Jakarta Sans, Fraunces & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            display: ['Fraunces', 'Georgia', 'serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    /* Pure Pitch-Black (#000000) Minimalist Theme */
+    html, body {
+      background-color: #000000;
+      color: #f4f4f5;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    .font-editorial {
+      font-family: 'Fraunces', Georgia, serif;
+      letter-spacing: -0.025em;
+      font-variation-settings: "SOFT" 50, "WONK" 0;
+    }
+
+    .obsidian-card {
+      background-color: #09090b;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 24px 60px -15px rgba(0, 0, 0, 0.95);
+    }
+
+    .sapphire-box {
+      background:
+        radial-gradient(125% 90% at 50% 0%, rgba(37, 99, 235, 0.24) 0%, rgba(29, 78, 216, 0.09) 42%, rgba(9, 9, 11, 0.96) 100%),
+        linear-gradient(145deg, rgba(59, 130, 246, 0.07) 0%, rgba(9, 9, 11, 0.98) 55%, rgba(30, 58, 138, 0.12) 100%);
+      border: 1px solid rgba(59, 130, 246, 0.30);
+      box-shadow:
+        inset 0 1px 0 0 rgba(96, 165, 250, 0.35),
+        0 24px 60px -15px rgba(29, 78, 216, 0.28),
+        0 20px 50px -12px rgba(0, 0, 0, 0.95);
+    }
+
+    .sapphire-top-accent {
+      height: 2px;
+      background: linear-gradient(90deg, transparent 0%, rgba(59, 130, 246, 0.75) 28%, rgba(96, 165, 250, 0.95) 50%, rgba(59, 130, 246, 0.75) 72%, transparent 100%);
+    }
+
+    /* Executive Minimalist Architectural Footer on Pure #000000 */
+    .executive-footer {
+      position: relative;
+      background-color: #000000;
+      background-image: radial-gradient(ellipse 50% 80% at 50% 0%, rgba(225, 29, 72, 0.06) 0%, transparent 75%);
+    }
+
+    .executive-divider {
+      height: 1px;
+      width: 100%;
+      background: linear-gradient(
+        90deg,
+        transparent 0%,
+        rgba(255, 255, 255, 0.06) 25%,
+        rgba(244, 63, 94, 0.28) 50%,
+        rgba(255, 255, 255, 0.06) 75%,
+        transparent 100%
+      );
+    }
+
+    .obsidian-input {
+      background-color: #000000;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .obsidian-input:focus {
+      outline: none;
+      border-color: #3b82f6;
+      box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+    }
+
+    .sapphire-crimson-line {
+      height: 1px;
+      background: linear-gradient(90deg, transparent 0%, #3b82f6 35%, #e11d48 65%, transparent 100%);
+    }
+
+    .btn-forge {
+      background: linear-gradient(135deg, #f43f5e 0%, #e11d48 52%, #b91c1c 100%);
+      border: 1px solid rgba(244, 63, 94, 0.35);
+      box-shadow: 0 10px 26px -8px rgba(136, 19, 55, 0.65);
+      transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease, opacity 0.18s ease;
+    }
+    .btn-forge:hover:not(:disabled) {
+      background: linear-gradient(135deg, #fb7185 0%, #f43f5e 52%, #dc2626 100%);
+      transform: translateY(-1px);
+      box-shadow: 0 14px 32px -6px rgba(244, 63, 94, 0.45), 0 6px 18px -4px rgba(136, 19, 55, 0.7);
+    }
+    .btn-forge:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+    }
+
+    /* Minimal Scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #000000;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1f1f23;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #3b82f6;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col font-sans antialiased selection:bg-blue-500/30 selection:text-blue-200">
+
+  <!-- ===================================================================== -->
+  <!-- 1. STUDIO VIEW (CENTERED JET-BLACK PROMPT WORKSPACE)                  -->
+  <!-- ===================================================================== -->
+  <div id="studioView" class="min-h-screen flex flex-col">
+    <!-- Decluttered Top Bar -->
+    <header class="sticky top-0 z-30 bg-black/90 backdrop-blur-xl border-b border-white/[0.08]">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+        <!-- Brand Mark -->
+        <div class="flex items-center gap-3">
+          <div class="w-8 h-8 rounded-lg bg-[#09090b] border border-white/15 flex items-center justify-center font-editorial font-bold text-sm tracking-tight text-white">
+            <span class="text-blue-500">S</span><span class="text-rose-500">M</span>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <span class="font-editorial text-sm sm:text-base font-bold tracking-tight text-white">
+              The Saarthi Mantra
+            </span>
+            <span class="text-[10px] font-mono uppercase px-2 py-0.5 rounded-md bg-white/[0.06] text-zinc-300 border border-white/10">
+              STUDIO
+            </span>
+          </div>
+        </div>
+
+        <!-- Right Controls: Saved Chapters + API Key Status Pill -->
+        <div class="flex items-center gap-2 sm:gap-2.5">
+          <button
+            id="openHistoryBtn"
+            type="button"
+            class="flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#09090b] hover:bg-zinc-900 border border-white/10 text-xs font-medium text-zinc-200 transition"
+          >
+            <svg class="w-3.5 h-3.5 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+            </svg>
+            <span class="hidden sm:inline">Saved Chapters</span>
+            <span id="savedCountBadge" class="px-1.5 py-0.2 rounded-full bg-blue-500/15 text-blue-400 font-mono text-[11px]">0</span>
+          </button>
+
+          <button
+            id="openApiModalBtn"
+            type="button"
+            class="flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#09090b] hover:bg-zinc-900 border border-white/10 text-xs font-medium text-zinc-200 transition"
+          >
+            <span id="apiPillDot" class="w-2 h-2 rounded-full bg-amber-400 shadow-[0_0_8px_#fbbf24]"></span>
+            <span id="apiPillText">API Key</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Centered Prompt Hero -->
+    <main class="flex-1 flex flex-col items-center justify-center px-4 sm:px-6 py-10 sm:py-14">
+      <div class="w-full max-w-2xl space-y-7">
+        <!-- Minimal Headline -->
+        <div class="text-center space-y-2.5">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#09090b] border border-white/10 text-[11px] font-mono text-zinc-400">
+            <span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span>
+            <span>CBSE Board Mastery Engine · Pure Obsidian Edition</span>
+          </div>
+          <h1 class="font-editorial text-3xl sm:text-5xl font-bold text-white leading-[1.12]">
+            What chapter are we mastering today?
+          </h1>
+          <p class="text-xs sm:text-sm text-zinc-400 max-w-lg mx-auto leading-relaxed">
+            Generate a complete interactive revision module with 3-part notes, audio teleprompter, 3D flashcards, and a 4-division CBSE practice arena.
+          </p>
+        </div>
+
+        <!-- Centered Jet-Black Prompt Card with Sapphire Blue Gradient Glow -->
+        <div class="sapphire-box rounded-2xl p-5 sm:p-6 space-y-5 relative overflow-hidden">
+          <div class="sapphire-top-accent absolute top-0 inset-x-0"></div>
+
+          <!-- Class & Subject Selectors -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <div>
+              <label for="classSelect" class="block text-[11px] font-mono uppercase tracking-wider text-zinc-400 mb-1.5">
+                Class / Exam Track
+              </label>
+              <select
+                id="classSelect"
+                class="obsidian-input w-full rounded-xl px-3.5 py-2.5 text-sm text-white"
+              >
+                <option value="CBSE Class 12" selected>CBSE Class 12</option>
+                <option value="JEE Main / Advanced">JEE Main / Advanced</option>
+                <option value="CBSE Class 11">CBSE Class 11</option>
+                <option value="CBSE Class 10">CBSE Class 10</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="subjectSelect" class="block text-[11px] font-mono uppercase tracking-wider text-zinc-400 mb-1.5">
+                Subject
+              </label>
+              <select
+                id="subjectSelect"
+                class="obsidian-input w-full rounded-xl px-3.5 py-2.5 text-sm text-white"
+              >
+                <option value="Physics" selected>Physics</option>
+                <option value="Chemistry">Chemistry</option>
+                <option value="Mathematics">Mathematics</option>
+                <option value="English Core">English Core</option>
+                <option value="Information Technology (802)">Information Technology (802)</option>
+                <option value="Macroeconomics">Macroeconomics</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Chapter Name & Custom Syllabus Focus -->
+          <div class="space-y-3">
+            <div>
+              <label for="chapterInput" class="block text-[11px] font-mono uppercase tracking-wider text-zinc-400 mb-1.5">
+                Chapter Name
+              </label>
+              <input
+                id="chapterInput"
+                type="text"
+                placeholder="e.g., Electrostatics, Haloalkanes & Haloarenes, Application of Integrals..."
+                class="obsidian-input w-full rounded-xl px-4 py-3 text-sm sm:text-base text-white placeholder-zinc-600"
+              />
+            </div>
+
+            <div>
+              <label for="focusInput" class="block text-[11px] font-mono uppercase tracking-wider text-zinc-500 mb-1.5">
+                Optional Focus / Specific Subtopics
+              </label>
+              <input
+                id="focusInput"
+                type="text"
+                placeholder="e.g., Gauss's Law derivations, SN1 vs SN2 mechanisms, PYQ numericals..."
+                class="obsidian-input w-full rounded-xl px-3.5 py-2 text-xs text-zinc-200 placeholder-zinc-600"
+              />
+            </div>
+          </div>
+
+          <!-- Quick-Pick CBSE Class 12 Topic Chips -->
+          <div class="space-y-2">
+            <span class="block text-[10px] font-mono uppercase tracking-widest text-zinc-500">
+              Quick-Pick Class 12 Topics
+            </span>
+            <div class="flex flex-wrap gap-1.5">
+              <button
+                type="button"
+                data-class="CBSE Class 12"
+                data-subject="Physics"
+                data-chapter="Electrostatics"
+                data-focus="Coulomb's Law, Electric Dipole, Gauss's Theorem & Capacitor Energy"
+                class="quick-chip px-2.5 py-1 rounded-lg bg-black hover:bg-zinc-900 border border-white/10 text-[11px] text-zinc-300 hover:border-blue-500/50 transition"
+              >
+                ⚡ Electrostatics
+              </button>
+              <button
+                type="button"
+                data-class="CBSE Class 12"
+                data-subject="Chemistry"
+                data-chapter="Haloalkanes & Haloarenes"
+                data-focus="SN1 vs SN2 mechanisms, Optical Activity, Saytzeff Rule & Name Reactions"
+                class="quick-chip px-2.5 py-1 rounded-lg bg-black hover:bg-zinc-900 border border-white/10 text-[11px] text-zinc-300 hover:border-rose-500/50 transition"
+              >
+                🧪 Haloalkanes &amp; Haloarenes
+              </button>
+              <button
+                type="button"
+                data-class="CBSE Class 12"
+                data-subject="Mathematics"
+                data-chapter="Application of Integrals"
+                data-focus="Area under simple curves, lines, circles, parabolas and ellipses"
+                class="quick-chip px-2.5 py-1 rounded-lg bg-black hover:bg-zinc-900 border border-white/10 text-[11px] text-zinc-300 hover:border-blue-500/50 transition"
+              >
+                ∫ Application of Integrals
+              </button>
+              <button
+                type="button"
+                data-class="CBSE Class 12"
+                data-subject="Information Technology (802)"
+                data-chapter="Java & SQL Connectivity"
+                data-focus="JDBC Architecture, DriverManager, Connection, Statement & ResultSet"
+                class="quick-chip px-2.5 py-1 rounded-lg bg-black hover:bg-zinc-900 border border-white/10 text-[11px] text-zinc-300 hover:border-rose-500/50 transition"
+              >
+                💻 Java &amp; SQL Connectivity
+              </button>
+            </div>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+            <button
+              id="generateBtn"
+              type="button"
+              class="btn-forge bg-gradient-to-r from-rose-500 via-rose-600 to-red-700 hover:from-rose-400 hover:via-rose-500 hover:to-red-600 border border-rose-400/30 shadow-lg shadow-rose-950/60 flex-1 py-3 px-5 rounded-xl text-white font-bold text-sm flex items-center justify-center gap-2"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+              </svg>
+              <span id="generateBtnText">Generate Saarthi Module</span>
+            </button>
+
+            <button
+              id="demoBtn"
+              type="button"
+              class="py-3 px-4 rounded-xl bg-black hover:bg-zinc-900 border border-white/12 text-xs font-semibold text-zinc-200 transition flex items-center justify-center gap-1.5"
+              title="Preview a complete offline module with zero API key"
+            >
+              <span>Instant Demo Module</span>
+            </button>
+          </div>
+
+          <!-- Multi-Stage Loading / Status Bar -->
+          <div id="loadingStageBox" class="hidden pt-3 border-t border-white/[0.06] space-y-2">
+            <div class="flex items-center justify-between text-xs font-mono">
+              <span id="loadingStageLabel" class="text-blue-400">Initializing Gemini 2.5 Flash...</span>
+              <span id="loadingPercentLabel" class="text-zinc-500">15%</span>
+            </div>
+            <div class="w-full h-1.5 rounded-full bg-zinc-900 overflow-hidden">
+              <div id="loadingProgressBar" class="h-full w-[15%] bg-gradient-to-r from-blue-500 to-rose-500 transition-all duration-500"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Minimalist Executive Footer -->
+    <footer class="executive-footer mt-auto">
+      <div class="executive-divider"></div>
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 py-9 flex flex-col items-center text-center gap-2">
+        <span class="text-[10px] font-mono uppercase tracking-[0.26em] text-zinc-500">
+          THE SAARTHI MANTRA &middot; AI STUDIO
+        </span>
+        <p class="text-xs sm:text-sm text-zinc-400 tracking-wide">
+          Designed &amp; Engineered by <span class="font-display font-semibold text-white">Saksham Kumar</span>
+        </p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 2. DEDICATED FULL-SCREEN LIVE PREVIEW STAGE                           -->
+  <!-- ===================================================================== -->
+  <div id="previewStageView" class="hidden fixed inset-0 z-40 bg-black flex flex-col">
+    <!-- Sleek Full-Viewport Preview Top Bar -->
+    <div class="h-14 px-3 sm:px-5 bg-black border-b border-white/10 flex items-center justify-between gap-2 shrink-0">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <button
+          id="backToStudioBtn"
+          type="button"
+          class="px-3 py-1.5 rounded-lg bg-[#09090b] hover:bg-zinc-900 border border-white/12 text-xs font-semibold text-white flex items-center gap-1.5 shrink-0 transition"
+        >
+          <span>← Back to Studio</span>
+        </button>
+
+        <span
+          id="previewChapterBadge"
+          class="truncate text-xs font-mono px-2.5 py-1 rounded-md bg-blue-500/10 text-blue-300 border border-blue-500/25"
+        >
+          Module Preview
+        </span>
+      </div>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <button
+          id="openNewTabBtn"
+          type="button"
+          class="px-3 py-1.5 rounded-lg bg-[#09090b] hover:bg-zinc-900 border border-white/12 text-xs font-medium text-zinc-200 transition"
+        >
+          Open in New Tab ↗
+        </button>
+        <button
+          id="downloadHtmlBtn"
+          type="button"
+          class="px-3 py-1.5 rounded-lg bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-500/35 text-xs font-bold text-emerald-300 transition"
+        >
+          Download Standalone .html
+        </button>
+      </div>
+    </div>
+
+    <!-- Full-Height Sandboxed Iframe -->
+    <iframe
+      id="previewIframe"
+      title="THE SAARTHI MANTRA Live Module"
+      class="w-full flex-1 border-0 bg-black"
+    ></iframe>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 3. SLEEK CENTERED API KEY MODAL                                       -->
+  <!-- ===================================================================== -->
+  <div id="apiModalBackdrop" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-md flex items-center justify-center p-4">
+    <div class="obsidian-card w-full max-w-md rounded-2xl p-5 sm:p-6 space-y-4 relative overflow-hidden">
+      <div class="sapphire-crimson-line absolute top-0 inset-x-0"></div>
+
+      <div class="flex items-center justify-between">
+        <div>
+          <span class="text-[10px] font-mono uppercase tracking-widest text-blue-400">Client-Side Vault</span>
+          <h2 class="font-editorial text-lg font-bold text-white">Google AI Studio Gemini API Key</h2>
+        </div>
+        <button id="closeApiModalBtn" type="button" class="w-8 h-8 rounded-lg bg-zinc-900 text-zinc-400 hover:text-white flex items-center justify-center">
+          ✕
+        </button>
+      </div>
+
+      <p class="text-xs text-zinc-400 leading-relaxed">
+        Paste your free Gemini API key (<code class="text-zinc-200">AQ...</code> or <code class="text-zinc-200">AIza...</code>). It is saved strictly inside your browser's <code class="text-blue-400">localStorage</code> and never leaves your device except to call Google's Gemini API directly.
+      </p>
+
+      <div class="space-y-2">
+        <div class="flex items-center justify-between">
+          <label for="apiKeyInput" class="text-[11px] font-mono uppercase text-zinc-400">API Key</label>
+          <a href="https://aistudio.google.com/api-keys" target="_blank" rel="noopener noreferrer" class="text-[11px] font-mono text-blue-400 hover:underline">
+            Get Free Key ↗
+          </a>
+        </div>
+        <div class="relative">
+          <input
+            id="apiKeyInput"
+            type="password"
+            placeholder="AQ.Ab8RN... or AIza..."
+            class="obsidian-input w-full rounded-xl px-3.5 py-2.5 pr-16 text-xs font-mono text-white placeholder-zinc-600"
+          />
+          <button
+            id="toggleKeyVisBtn"
+            type="button"
+            class="absolute right-2 top-1/2 -translate-y-1/2 px-2 py-1 rounded bg-zinc-900 text-[10px] font-mono text-zinc-300 hover:text-white"
+          >
+            Show
+          </button>
+        </div>
+      </div>
+
+      <div class="flex items-center justify-end gap-2 pt-2">
+        <button
+          id="clearKeyBtn"
+          type="button"
+          class="px-3.5 py-2 rounded-xl bg-rose-500/10 hover:bg-rose-500/20 border border-rose-500/30 text-xs font-semibold text-rose-300 transition"
+        >
+          Clear Key
+        </button>
+        <button
+          id="saveKeyBtn"
+          type="button"
+          class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-xs font-bold text-white transition"
+        >
+          Save to Browser
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 4. SAVED CHAPTERS DRAWER                                              -->
+  <!-- ===================================================================== -->
+  <div id="historyDrawerBackdrop" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex justify-end">
+    <div class="w-full max-w-md bg-[#09090b] border-l border-white/10 h-full flex flex-col">
+      <div class="p-4 sm:p-5 border-b border-white/10 flex items-center justify-between">
+        <div>
+          <span class="text-[10px] font-mono uppercase tracking-widest text-rose-400">Local Library</span>
+          <h3 class="font-editorial text-lg font-bold text-white">Saved Chapters</h3>
+        </div>
+        <button id="closeHistoryBtn" type="button" class="w-8 h-8 rounded-lg bg-zinc-900 text-zinc-400 hover:text-white flex items-center justify-center">
+          ✕
+        </button>
+      </div>
+
+      <div id="historyListContainer" class="flex-1 overflow-y-auto p-4 space-y-2.5"></div>
+
+      <div class="p-4 border-t border-white/10 flex items-center justify-between">
+        <span class="text-[11px] font-mono text-zinc-500">Stored in browser localStorage</span>
+        <button id="clearHistoryBtn" type="button" class="text-xs font-mono text-rose-400 hover:text-rose-300">
+          Clear All
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Subtle Floating Toast (Replaces alert()) -->
+  <div
+    id="toastEl"
+    class="hidden fixed bottom-5 right-5 z-50 max-w-sm px-4 py-3 rounded-xl bg-[#09090b] border border-white/15 shadow-2xl text-xs font-medium text-white flex items-center gap-2.5"
+  >
+    <span id="toastDot" class="w-2 h-2 rounded-full bg-blue-500"></span>
+    <span id="toastText">Notification</span>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. STORAGE KEYS & STATE
+    // =========================================================================
+    const KEY_STORAGE = 'saarthi_studio_api_key_v3';
+    const HISTORY_STORAGE = 'saarthi_studio_saved_chapters_v3';
+
+    let currentCompiledHtml = '';
+    let currentFileSlug = 'saarthi-mantra-module';
+
+    // =========================================================================
+    // 2. TOAST NOTIFICATION SYSTEM
+    // =========================================================================
+    let toastTimeout = null;
+    function notify(msg, tone = 'info') {
+      const toastEl = document.getElementById('toastEl');
+      const toastDot = document.getElementById('toastDot');
+      const toastText = document.getElementById('toastText');
+
+      toastDot.className =
+        tone === 'success'
+          ? 'w-2 h-2 rounded-full bg-emerald-400'
+          : tone === 'error'
+          ? 'w-2 h-2 rounded-full bg-rose-500'
+          : 'w-2 h-2 rounded-full bg-blue-500';
+
+      toastText.textContent = msg;
+      toastEl.classList.remove('hidden');
+
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => toastEl.classList.add('hidden'), 3600);
+    }
+
+    // =========================================================================
+    // 3. API KEY MODAL & STATUS PILL
+    // =========================================================================
+    const apiModalBackdrop = document.getElementById('apiModalBackdrop');
+    const apiKeyInput = document.getElementById('apiKeyInput');
+    const apiPillDot = document.getElementById('apiPillDot');
+    const apiPillText = document.getElementById('apiPillText');
+
+    function refreshApiKeyStatus() {
+      const key = (localStorage.getItem(KEY_STORAGE) || '').trim();
+      apiKeyInput.value = key;
+      if (key.length > 10) {
+        apiPillDot.className = 'w-2 h-2 rounded-full bg-emerald-400 shadow-[0_0_8px_#34d399]';
+        apiPillText.textContent = 'API Connected';
+      } else {
+        apiPillDot.className = 'w-2 h-2 rounded-full bg-amber-400 shadow-[0_0_8px_#fbbf24]';
+        apiPillText.textContent = 'API Key';
+      }
+    }
+
+    document.getElementById('openApiModalBtn').addEventListener('click', () => {
+      refreshApiKeyStatus();
+      apiModalBackdrop.classList.remove('hidden');
+      apiKeyInput.focus();
+    });
+
+    document.getElementById('closeApiModalBtn').addEventListener('click', () => {
+      apiModalBackdrop.classList.add('hidden');
+    });
+
+    document.getElementById('toggleKeyVisBtn').addEventListener('click', (e) => {
+      const isPass = apiKeyInput.type === 'password';
+      apiKeyInput.type = isPass ? 'text' : 'password';
+      e.target.textContent = isPass ? 'Hide' : 'Show';
+    });
+
+    document.getElementById('saveKeyBtn').addEventListener('click', () => {
+      const val = apiKeyInput.value.trim();
+      if (!val) {
+        notify('Paste your Gemini API key before saving.', 'error');
+        return;
+      }
+      localStorage.setItem(KEY_STORAGE, val);
+      refreshApiKeyStatus();
+      apiModalBackdrop.classList.add('hidden');
+      notify('Gemini API key saved locally in browser.', 'success');
+    });
+
+    document.getElementById('clearKeyBtn').addEventListener('click', () => {
+      localStorage.removeItem(KEY_STORAGE);
+      apiKeyInput.value = '';
+      refreshApiKeyStatus();
+      notify('API key cleared from browser.', 'info');
+    });
+
+    // =========================================================================
+    // 4. QUICK-PICK CHIPS
+    // =========================================================================
+    document.querySelectorAll('.quick-chip').forEach((chip) => {
+      chip.addEventListener('click', () => {
+        document.getElementById('classSelect').value = chip.dataset.class;
+        document.getElementById('subjectSelect').value = chip.dataset.subject;
+        document.getElementById('chapterInput').value = chip.dataset.chapter;
+        document.getElementById('focusInput').value = chip.dataset.focus;
+        notify(`Loaded "${chip.dataset.chapter}" preset`, 'info');
+      });
+    });
+
+    // =========================================================================
+    // 5. SAVED CHAPTERS LIBRARY (LOCALSTORAGE)
+    // =========================================================================
+    function getSavedChapters() {
+      try {
+        return JSON.parse(localStorage.getItem(HISTORY_STORAGE) || '[]');
+      } catch {
+        return [];
+      }
+    }
+
+    function saveChapterToHistory(moduleData) {
+      const list = getSavedChapters();
+      const id = `${moduleData.classAndSubject}::${moduleData.chapterTitle}`.toLowerCase();
+      const filtered = list.filter((item) => item.id !== id);
+      filtered.unshift({
+        id,
+        savedAt: new Date().toLocaleDateString('en-IN', { day: '2-digit', month: 'short', year: 'numeric' }),
+        data: moduleData
+      });
+      // Keep latest 15 chapters to respect localStorage quota
+      localStorage.setItem(HISTORY_STORAGE, JSON.stringify(filtered.slice(0, 15)));
+      renderHistoryDrawer();
+    }
+
+    function renderHistoryDrawer() {
+      const list = getSavedChapters();
+      document.getElementById('savedCountBadge').textContent = String(list.length);
+
+      const container = document.getElementById('historyListContainer');
+      container.innerHTML = '';
+
+      if (list.length === 0) {
+        container.innerHTML = `
+          <div class="py-16 text-center space-y-2">
+            <p class="text-xs font-mono text-zinc-400">No saved chapters yet.</p>
+            <p class="text-[11px] text-zinc-600">Generated modules are automatically archived here for 1-click reopening.</p>
+          </div>
+        `;
+        return;
+      }
+
+      list.forEach((item) => {
+        const card = document.createElement('div');
+        card.className = 'p-3.5 rounded-xl bg-black border border-white/10 hover:border-blue-500/40 transition flex items-center justify-between gap-3 cursor-pointer';
+        card.innerHTML = `
+          <div class="min-w-0">
+            <div class="text-[10px] font-mono text-blue-400 truncate">${escapeHtml(item.data.classAndSubject)}</div>
+            <div class="text-sm font-bold text-white truncate">${escapeHtml(item.data.chapterTitle)}</div>
+            <div class="text-[10px] font-mono text-zinc-500 mt-0.5">Saved ${escapeHtml(item.savedAt)}</div>
+          </div>
+          <span class="px-2.5 py-1 rounded-lg bg-zinc-900 text-[11px] font-mono text-zinc-200 shrink-0">Open →</span>
+        `;
+        card.addEventListener('click', () => {
+          document.getElementById('historyDrawerBackdrop').classList.add('hidden');
+          openPreviewStage(item.data);
+        });
+        container.appendChild(card);
+      });
+    }
+
+    document.getElementById('openHistoryBtn').addEventListener('click', () => {
+      renderHistoryDrawer();
+      document.getElementById('historyDrawerBackdrop').classList.remove('hidden');
+    });
+
+    document.getElementById('closeHistoryBtn').addEventListener('click', () => {
+      document.getElementById('historyDrawerBackdrop').classList.add('hidden');
+    });
+
+    document.getElementById('clearHistoryBtn').addEventListener('click', () => {
+      localStorage.removeItem(HISTORY_STORAGE);
+      renderHistoryDrawer();
+      notify('Cleared saved chapter history.', 'info');
+    });
+
+    // =========================================================================
+    // 6. FULL-SCREEN PREVIEW STAGE & STANDALONE EXPORT
+    // =========================================================================
+    const studioView = document.getElementById('studioView');
+    const previewStageView = document.getElementById('previewStageView');
+    const previewIframe = document.getElementById('previewIframe');
+    const previewChapterBadge = document.getElementById('previewChapterBadge');
+
+    function openPreviewStage(moduleData) {
+      currentCompiledHtml = buildSaarthiMantraHTML(moduleData);
+      currentFileSlug = (moduleData.chapterTitle || 'saarthi-mantra')
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, '-')
+        .replace(/(^-|-$)/g, '');
+
+      previewChapterBadge.textContent = `${moduleData.classAndSubject} · ${moduleData.chapterTitle}`;
+      previewIframe.srcdoc = currentCompiledHtml;
+
+      studioView.classList.add('hidden');
+      previewStageView.classList.remove('hidden');
+    }
+
+    document.getElementById('backToStudioBtn').addEventListener('click', () => {
+      previewStageView.classList.add('hidden');
+      studioView.classList.remove('hidden');
+    });
+
+    document.getElementById('openNewTabBtn').addEventListener('click', () => {
+      if (!currentCompiledHtml) return;
+      const blob = new Blob([currentCompiledHtml], { type: 'text/html;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      window.open(url, '_blank', 'noopener,noreferrer');
+    });
+
+    document.getElementById('downloadHtmlBtn').addEventListener('click', () => {
+      if (!currentCompiledHtml) return;
+      const blob = new Blob([currentCompiledHtml], { type: 'text/html;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `${currentFileSlug || 'saarthi-mantra'}.html`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      notify(`Downloaded ${currentFileSlug}.html`, 'success');
+    });
+
+    // =========================================================================
+    // 7. OFFLINE DEMO MODULE (ELECTROSTATICS - CLASS 12 PHYSICS)
+    // =========================================================================
+    function getOfflineDemoModule() {
+      return {
+        classAndSubject: 'CBSE Class 12 · Physics',
+        chapterTitle: 'Electrostatics',
+        chapterSubtitle: 'Coulomb’s Law, Electric Dipole, Gauss’s Theorem & Electrostatic Potential — Complete Board Mastery',
+        part1Short: 'Part I · Charges & Fields',
+        part1Title: 'Coulomb’s Law, Electric Field Lines & Electric Dipole',
+        part1BodyHtml: `
+          <p class="text-zinc-300 leading-relaxed mb-4">
+            <span class="kw-blue">Quantisation of Charge</span> states that electric charge on any body is always an integral multiple of the elementary charge <code class="text-blue-300">e = 1.6 × 10⁻¹⁹ C</code>, expressed as <span class="kw-emerald">q = ±ne</span>.
+          </p>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 mb-5">
+            <div class="p-4 rounded-xl bg-black border border-blue-500/25">
+              <div class="text-[11px] font-mono uppercase text-blue-400 mb-1">Electric Dipole Moment (p)</div>
+              <p class="text-xs text-zinc-300 leading-relaxed">
+                Defined as <span class="kw-blue">p = q × 2a</span>, directed from <strong>negative (-q) to positive (+q)</strong> charge. SI unit: <span class="kw-emerald">C·m</span>.
+              </p>
+            </div>
+            <div class="p-4 rounded-xl bg-black border border-rose-500/25">
+              <div class="text-[11px] font-mono uppercase text-rose-400 mb-1">Axial vs Equatorial Field</div>
+              <p class="text-xs text-zinc-300 leading-relaxed">
+                For a short dipole (<code class="text-zinc-200">r ≫ a</code>): <span class="kw-rose">E_axial = 2kp / r³</span> (along <strong>p</strong>) and <span class="kw-amber">E_equatorial = kp / r³</span> (opposite to <strong>p</strong>). Ratio = <strong>2 : 1</strong>.
+              </p>
+            </div>
+          </div>
+          <div class="p-4 rounded-xl bg-rose-950/20 border border-rose-500/30 text-xs text-rose-200 leading-relaxed">
+            <strong>Torque &amp; Equilibrium Trap:</strong> Torque on a dipole in uniform electric field is <span class="kw-rose">τ = pE sinθ</span>. At <code class="text-white">θ = 0°</code>, dipole is in <strong>stable equilibrium</strong> (<code class="text-emerald-300">U = -pE</code>); at <code class="text-white">θ = 180°</code>, it is in <strong>unstable equilibrium</strong> (<code class="text-rose-300">U = +pE</code>).
+          </div>
+        `,
+        part2Short: 'Part II · Gauss’s Theorem',
+        part2Title: 'Electric Flux & Applications of Gauss’s Law',
+        part2BodyHtml: `
+          <p class="text-zinc-300 leading-relaxed mb-4">
+            <span class="kw-blue">Gauss’s Theorem</span> states that the total electric flux through any closed Gaussian surface is equal to <span class="kw-emerald">1/ε₀</span> times the net charge enclosed: <code class="text-blue-300">Φ = ∮ E·dA = q_enclosed / ε₀</code>.
+          </p>
+          <div class="overflow-x-auto mb-5">
+            <table class="w-full text-left border-collapse text-xs">
+              <thead>
+                <tr class="border-b border-white/15 text-blue-400 font-mono uppercase">
+                  <th class="py-2.5 px-3">Charge Distribution</th>
+                  <th class="py-2.5 px-3">Electric Field Formula</th>
+                  <th class="py-2.5 px-3">Distance Dependence</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-white/10 text-zinc-300">
+                <tr>
+                  <td class="py-2.5 px-3 font-semibold text-white">Infinitely Long Straight Wire (λ)</td>
+                  <td class="py-2.5 px-3 font-mono text-emerald-300">E = λ / (2πε₀r)</td>
+                  <td class="py-2.5 px-3"><span class="kw-blue">E ∝ 1/r</span></td>
+                </tr>
+                <tr>
+                  <td class="py-2.5 px-3 font-semibold text-white">Infinite Plane Sheet (σ)</td>
+                  <td class="py-2.5 px-3 font-mono text-rose-300">E = σ / (2ε₀)</td>
+                  <td class="py-2.5 px-3"><span class="kw-rose">Independent of r</span></td>
+                </tr>
+                <tr>
+                  <td class="py-2.5 px-3 font-semibold text-white">Thin Spherical Shell (R)</td>
+                  <td class="py-2.5 px-3 font-mono text-amber-300">Outside: kq/r² | Inside: 0</td>
+                  <td class="py-2.5 px-3"><span class="kw-amber">Zero inside cavity</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        `,
+        part3Short: 'Part III · Potential & Capacitors',
+        part3Title: 'Electrostatic Potential, Equipotential Surfaces & Dielectrics',
+        part3BodyHtml: `
+          <ul class="space-y-2.5 text-sm text-zinc-300 list-disc pl-5 mb-4">
+            <li><span class="kw-blue">Equipotential Surface:</span> Work done in moving a test charge between any two points on an equipotential surface is <span class="kw-emerald">zero</span>. Electric field lines are always <strong>perpendicular</strong> to equipotential surfaces.</li>
+            <li><span class="kw-rose">Relation between E and V:</span> <code class="text-rose-300">E = -dV/dr</code> — the negative sign shows that electric field points in the direction of <strong>decreasing potential</strong>.</li>
+            <li><span class="kw-amber">Dielectric Insertion in Parallel Plate Capacitor:</span> Inserting a dielectric slab of constant <code class="text-white">K</code> increases capacitance to <span class="kw-emerald">C' = KC₀</span>. If battery stays disconnected, charge <code class="text-white">Q</code> remains constant while <code class="text-white">V</code> drops to <code class="text-white">V₀/K</code>.</li>
+          </ul>
+        `,
+        flashcards: [
+          {
+            frontTag: 'Dipole · Equilibrium',
+            frontQuestion: 'Why is θ = 180° called the position of unstable equilibrium for an electric dipole in a uniform electric field?',
+            backAnswer: 'At θ = 180°, torque τ = pE sin180° = 0, so net torque is zero, but potential energy U = -pE cos180° = +pE is maximum. A slight angular displacement produces a restoring torque that flips it away from 180°.'
+          },
+          {
+            frontTag: 'Gauss’s Law · Graph',
+            frontQuestion: 'How does the electric field of an infinitely charged plane sheet vary with perpendicular distance r from the sheet?',
+            backAnswer: 'It does not vary at all! E = σ / (2ε₀) is completely independent of distance r, producing a uniform electric field.'
+          },
+          {
+            frontTag: 'Equipotential Surfaces',
+            frontQuestion: 'Why can two equipotential surfaces never intersect each other?',
+            backAnswer: 'If two equipotential surfaces intersected, there would be two different values of electric potential (and two directions of electric field normal to each surface) at the point of intersection, which is physically impossible.'
+          },
+          {
+            frontTag: 'Capacitors · Battery Disconnected',
+            frontQuestion: 'A charged capacitor is disconnected from a battery and a dielectric slab (K) is inserted. What happens to Charge (Q), Potential (V), and Energy (U)?',
+            backAnswer: 'Charge Q remains conserved (unchanged). Capacitance becomes KC₀, so Potential drops to V₀/K and stored Electrostatic Energy decreases to U₀/K.'
+          }
+        ],
+        mcqs: [
+          {
+            question: 'Two point charges +4q and +q are separated by distance r. Where should a third charge be placed for equilibrium?',
+            options: ['At r/3 from +4q', 'At 2r/3 from +4q', 'At r/2 from both', 'Outside the line segment'],
+            correctIdx: 1,
+            explanation: 'Equilibrium point lies closer to the smaller charge (+q): x = r / (√(4q/q) + 1) = r/3 from +q, which is 2r/3 from +4q.'
+          },
+          {
+            question: 'Electric flux emerging from a closed surface enclosing an electric dipole of moment p is:',
+            options: ['p / ε₀', '2q / ε₀', 'Zero', 'q / ε₀'],
+            correctIdx: 2,
+            explanation: 'Net charge enclosed by a closed surface surrounding an electric dipole is +q + (-q) = 0. By Gauss’s law, Φ = q_enclosed / ε₀ = 0.'
+          },
+          {
+            question: 'Which of the following is NOT a property of equipotential surfaces?',
+            options: ['They are closely spaced in strong electric fields', 'Work done along the surface is zero', 'They intersect at sharp edges of conductors', 'Electric field is always normal to them'],
+            correctIdx: 2,
+            explanation: 'Equipotential surfaces never intersect anywhere, even near sharp edges.'
+          },
+          {
+            question: 'If the distance between plates of a parallel plate air capacitor is doubled and a dielectric of K = 4 is filled, new capacitance becomes:',
+            options: ['C₀ / 2', '2 C₀', '4 C₀', '8 C₀'],
+            correctIdx: 1,
+            explanation: 'C\' = Kε₀A / (2d) = (4/2) C₀ = 2 C₀.'
+          }
+        ],
+        assertionReason: [
+          {
+            assertion: 'Electric field inside a hollow metallic spherical shell carrying charge Q is always zero.',
+            reason: 'Any Gaussian surface drawn inside the hollow cavity encloses zero net charge.',
+            correctIdx: 0,
+            explanation: 'Both A and R are true, and R directly explains A via Gauss’s theorem (∮ E·dA = q_in/ε₀ = 0).'
+          },
+          {
+            assertion: 'Work done in moving a charge along an equipotential surface is always zero.',
+            reason: 'Electric field lines are parallel to equipotential surfaces.',
+            correctIdx: 2,
+            explanation: 'Assertion is true, but Reason is false because electric field lines are always perpendicular (normal) to equipotential surfaces.'
+          }
+        ],
+        caseStudy: {
+          passage: 'A parallel plate capacitor of plate area A and plate separation d is connected to a DC battery of voltage V₀. After full charging, the battery is disconnected and a dielectric slab of dielectric constant K = 5 completely fills the space between the plates.',
+          questions: [
+            {
+              question: 'What happens to the electric field between the plates after inserting the dielectric slab?',
+              options: ['Increases 5 times', 'Decreases to 1/5th of initial value', 'Remains unchanged', 'Becomes zero'],
+              correctIdx: 1,
+              explanation: 'Due to induced polarization charges opposing the external field, net electric field inside dielectric reduces to E₀ / K = E₀ / 5.'
+            },
+            {
+              question: 'What happens to the total charge stored on the plates?',
+              options: ['Increases 5 times', 'Decreases 5 times', 'Remains conserved', 'Doubles'],
+              correctIdx: 2,
+              explanation: 'Because the battery was disconnected before inserting the slab, plates are isolated and total charge Q remains conserved.'
+            },
+            {
+              question: 'Electrostatic potential energy stored in the capacitor becomes:',
+              options: ['5 U₀', 'U₀ / 5', '25 U₀', 'U₀'],
+              correctIdx: 1,
+              explanation: 'U\' = Q² / (2C\') = Q² / (2KC₀) = U₀ / 5.'
+            }
+          ]
+        },
+        pyqs: [
+          {
+            yearTag: 'CBSE 2024 · Set 2',
+            marks: 3,
+            question: 'State Gauss’s theorem in electrostatics. Using it, derive an expression for the electric field due to an infinitely long straight uniformly charged wire of linear charge density λ.',
+            keywords: ['1/ε₀', 'enclosed', 'cylindrical', '2πrl', 'λ / 2πε₀r', 'radial'],
+            modelAnswer: 'Gauss’s Theorem: Total electric flux through a closed surface is 1/ε₀ times the net charge enclosed (Φ = q_encl / ε₀).\nDerivation: Consider a coaxial cylindrical Gaussian surface of radius r and length l around the wire. Flux through flat circular ends is zero (E ⊥ dA). Through the curved surface: Φ = E × (2πrl). Enclosed charge q = λl.\nEquating: E(2πrl) = λl / ε₀ ⇒ E = λ / (2πε₀r), directed radially outward for λ > 0.'
+          },
+          {
+            yearTag: 'CBSE 2023 · Set 1',
+            marks: 2,
+            question: 'Derive the expression for torque acting on an electric dipole of dipole moment p placed in a uniform electric field E at an angle θ.',
+            keywords: ['qE', 'opposite', 'couple', '2a sinθ', 'pE sinθ', 'p × E'],
+            modelAnswer: 'Forces +qE and -qE act on charges +q and -q respectively in opposite directions, forming a couple (net translational force = 0).\nMagnitude of torque τ = Force × perpendicular distance between lines of action = qE × (2a sinθ) = (q·2a)E sinθ = pE sinθ. In vector form: τ = p × E.'
+          }
+        ],
+        doubtChips: [
+          'Why is E zero inside a conductor?',
+          'Axial vs Equatorial field ratio',
+          'Dielectric with battery connected vs disconnected',
+          'Why field lines never intersect'
+        ],
+        doubtKb: [
+          {
+            keys: ['inside', 'conductor', 'zero', 'shielding'],
+            answer: 'Under electrostatic conditions, free electrons inside a conductor rearrange themselves on the outer surface until the internal induced field completely cancels the external electric field, making net E = 0 inside the bulk (electrostatic shielding).'
+          },
+          {
+            keys: ['axial', 'equatorial', 'ratio'],
+            answer: 'For a short dipole (r ≫ a), E_axial = 2kp/r³ and E_equatorial = kp/r³. Thus E_axial : E_equatorial = 2 : 1, and their directions are antiparallel (180° apart).'
+          },
+          {
+            keys: ['dielectric', 'battery', 'connected', 'disconnected'],
+            answer: 'If battery stays CONNECTED: Potential V stays constant, so Q increases to KQ₀ and Energy increases to KU₀. If battery is DISCONNECTED: Charge Q stays constant, so V drops to V₀/K and Energy drops to U₀/K.'
+          },
+          {
+            keys: ['intersect', 'lines', 'cross'],
+            answer: 'The tangent to an electric field line gives the unique direction of net electric field at that point. If two lines intersected, there would be two directions of E at a single point, which is impossible.'
+          }
+        ]
+      };
+    }
+
+    // =========================================================================
+    // 8. LOCKED "THE SAARTHI MANTRA" OUTPUT TEMPLATE COMPILER
+    // =========================================================================
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function buildSaarthiMantraHTML(data) {
+      const safeJson = JSON.stringify(data).replace(/<\/script>/gi, '<\\/script>');
+
+      return `<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>THE SAARTHI MANTRA · ${escapeHtml(data.chapterTitle)}</title>
+  <script src="https://cdn.tailwindcss.com"><\/script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            display: ['Fraunces', 'Georgia', 'serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+        },
+      },
+    };
+  <\/script>
+  <style>
+    html, body {
+      background-color: #000000;
+      color: #f4f4f5;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    .font-editorial {
+      font-family: 'Fraunces', Georgia, serif;
+      letter-spacing: -0.025em;
+      font-variation-settings: "SOFT" 50, "WONK" 0;
+    }
+    .obsidian-panel {
+      background-color: #09090b;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 20px 50px -15px rgba(0, 0, 0, 0.95);
+    }
+    .accent-hairline {
+      height: 1px;
+      background: linear-gradient(90deg, #3b82f6 0%, #e11d48 100%);
+    }
+
+    /* CBSE Keyword Highlights */
+    body.kw-on .kw-blue {
+      background: rgba(59, 130, 246, 0.16);
+      color: #93c5fd;
+      border-bottom: 1.5px solid #3b82f6;
+      padding: 0 4px;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+    body.kw-on .kw-rose {
+      background: rgba(225, 29, 72, 0.18);
+      color: #fda4af;
+      border-bottom: 1.5px solid #e11d48;
+      padding: 0 4px;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+    body.kw-on .kw-emerald {
+      background: rgba(16, 185, 129, 0.16);
+      color: #6ee7b7;
+      border-bottom: 1.5px solid #10b981;
+      padding: 0 4px;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+    body.kw-on .kw-amber {
+      background: rgba(245, 158, 11, 0.16);
+      color: #fcd34d;
+      border-bottom: 1.5px solid #f59e0b;
+      padding: 0 4px;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+
+    /* 3D Concept Flashcard Flip */
+    .flip-stage { perspective: 1100px; }
+    .flip-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+      transform-style: preserve-3d;
+    }
+    .flip-card.is-flipped .flip-inner { transform: rotateY(180deg); }
+    .flip-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+    }
+    .flip-back { transform: rotateY(180deg); }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col font-sans antialiased kw-on selection:bg-blue-500/30">
+
+  <!-- Sticky Header with Scroll Progress Bar -->
+  <header class="sticky top-0 z-40 bg-black/92 backdrop-blur-xl border-b border-white/[0.08]">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div>
+        <div class="flex items-center gap-2">
+          <span class="text-[11px] font-mono font-semibold tracking-[0.14em] uppercase text-rose-500">THE SAARTHI MANTRA</span>
+          <span class="text-zinc-600">•</span>
+          <span id="modClassSubject" class="text-[11px] font-mono text-blue-400"></span>
+        </div>
+        <h1 id="modChapterTitle" class="font-editorial text-xl sm:text-2xl font-bold text-white"></h1>
+      </div>
+        <h1 id="modChapterTitle" class="text-lg sm:text-xl font-extrabold text-white tracking-tight"></h1>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <div class="px-3 py-1.5 rounded-full bg-[#09090b] border border-blue-500/30 flex items-center gap-1.5">
+          <span class="text-xs">⚡</span>
+          <span id="xpBadge" class="text-xs font-mono font-bold text-blue-400">0 XP</span>
+        </div>
+
+        <button
+          id="kwToggleBtn"
+          type="button"
+          class="px-3 py-1.5 rounded-full bg-[#09090b] border border-amber-500/35 text-amber-300 text-xs font-semibold hover:bg-zinc-900 transition"
+        >
+          Keywords: ON
+        </button>
+
+        <button
+          id="openDoubtDrawerBtn"
+          type="button"
+          class="px-3.5 py-1.5 rounded-full bg-gradient-to-r from-blue-600 to-rose-600 text-white text-xs font-bold shadow-lg hover:opacity-95 transition"
+        >
+          Doubt Corner
+        </button>
+      </div>
+    </div>
+    <!-- Live Scroll Progress Bar -->
+    <div class="w-full h-[2px] bg-zinc-900">
+      <div id="scrollProgressBar" class="h-full w-0 bg-gradient-to-r from-blue-500 to-rose-500 transition-all duration-100"></div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-5xl w-full mx-auto px-4 py-6 space-y-8">
+
+    <!-- Subtitle & Mastery Progress -->
+    <section class="obsidian-panel rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+      <p id="modSubtitle" class="text-xs sm:text-sm text-zinc-300"></p>
+      <div class="flex items-center gap-3 shrink-0">
+        <span class="text-[11px] font-mono uppercase text-zinc-500">Mastery:</span>
+        <div class="w-28 h-1.5 rounded-full bg-zinc-900 overflow-hidden">
+          <div id="masteryBar" class="h-full w-0 bg-gradient-to-r from-blue-500 to-emerald-400 transition-all duration-500"></div>
+        </div>
+        <span id="masteryCount" class="text-xs font-mono font-bold text-emerald-400">0/3</span>
+      </div>
+    </section>
+
+    <!-- 3-Part Interactive Study Lesson -->
+    <section class="obsidian-panel rounded-2xl overflow-hidden">
+      <div class="grid grid-cols-3 border-b border-white/[0.08] bg-black">
+        <button data-part="1" class="part-btn py-3 px-2 text-xs sm:text-sm font-bold text-center border-b-2 border-blue-500 text-white bg-white/[0.03] transition"></button>
+        <button data-part="2" class="part-btn py-3 px-2 text-xs sm:text-sm font-semibold text-center border-b-2 border-transparent text-zinc-500 hover:text-zinc-200 transition"></button>
+        <button data-part="3" class="part-btn py-3 px-2 text-xs sm:text-sm font-semibold text-center border-b-2 border-transparent text-zinc-500 hover:text-zinc-200 transition"></button>
+      </div>
+
+      <div class="p-5 sm:p-6 space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-3 pb-3.5 border-b border-white/[0.08]">
+          <h2 id="partTitleEl" class="font-editorial text-lg sm:text-xl font-bold text-white"></h2>
+          <div class="flex items-center gap-2">
+            <button
+              id="listenBtn"
+              type="button"
+              class="px-3 py-1.5 rounded-xl bg-black hover:bg-zinc-900 border border-blue-500/35 text-blue-400 text-xs font-semibold transition"
+            >
+              🔊 Listen (en-IN)
+            </button>
+            <button
+              id="masterBtn"
+              type="button"
+              class="px-3 py-1.5 rounded-xl bg-emerald-500/10 hover:bg-emerald-500/20 border border-emerald-500/35 text-emerald-300 text-xs font-semibold transition"
+            >
+              ✓ Mark Mastered (+20 XP)
+            </button>
+          </div>
+        </div>
+
+        <div id="partBodyEl" class="text-sm leading-relaxed"></div>
+      </div>
+    </section>
+
+    <!-- 3D Concept Flashcards -->
+    <section class="space-y-3">
+      <div class="flex items-center justify-between">
+        <h3 class="text-xs font-mono uppercase tracking-widest text-blue-400 font-bold">
+          Active Recall · 3D Concept Flashcards (Tap to Flip)
+        </h3>
+        <span class="text-[11px] font-mono text-zinc-500">High-Yield Cards</span>
+      </div>
+      <div id="flashcardsWrap" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+    </section>
+
+    <!-- 4-Division Practice Arena -->
+    <section class="obsidian-panel rounded-2xl p-5 sm:p-6 space-y-6">
+      <div class="flex flex-wrap items-center justify-between gap-3 border-b border-white/[0.08] pb-4">
+        <div>
+          <span class="text-[10px] font-mono uppercase tracking-widest text-rose-500 font-bold">Board Readiness Arena</span>
+          <h3 class="font-editorial text-xl font-bold text-white">4-Division Practice Arena</h3>
+        </div>
+        <div class="flex flex-wrap gap-1.5">
+          <button data-div="1" class="div-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-blue-600 text-white">Div I · MCQs (+10 XP)</button>
+          <button data-div="2" class="div-btn px-3 py-1.5 rounded-xl text-xs font-semibold bg-black border border-white/10 text-zinc-300 hover:bg-zinc-900">Div II · Assertion-Reason (+15 XP)</button>
+          <button data-div="3" class="div-btn px-3 py-1.5 rounded-xl text-xs font-semibold bg-black border border-white/10 text-zinc-300 hover:bg-zinc-900">Div III · Case-Based (+15 XP)</button>
+          <button data-div="4" class="div-btn px-3 py-1.5 rounded-xl text-xs font-semibold bg-black border border-white/10 text-zinc-300 hover:bg-zinc-900">Div IV · PYQ Rubric Grader</button>
+        </div>
+      </div>
+
+      <div id="divBodyWrap" class="space-y-4"></div>
+    </section>
+
+  </main>
+
+  <!-- Slide-Up Saarthi Doubt Corner Bottom Sheet -->
+  <div id="doubtSheetBackdrop" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-end justify-center">
+    <div class="obsidian-panel w-full max-w-2xl rounded-t-3xl p-5 sm:p-6 space-y-4 border-t border-blue-500/40">
+      <div class="flex items-center justify-between">
+        <div>
+          <span class="text-[10px] font-mono uppercase tracking-widest text-rose-500 font-bold">Instant Concept Clarifier</span>
+          <h4 class="font-editorial text-lg font-bold text-white">Saarthi Doubt Corner</h4>
+        </div>
+        <button id="closeDoubtDrawerBtn" type="button" class="w-8 h-8 rounded-full bg-zinc-900 text-zinc-400 hover:text-white flex items-center justify-center">
+          ✕
+        </button>
+      </div>
+
+      <div id="doubtChipsList" class="flex flex-wrap gap-1.5"></div>
+
+      <div class="flex gap-2">
+        <input
+          id="doubtInput"
+          type="text"
+          placeholder="Search a concept or ask a doubt from this chapter..."
+          class="flex-1 bg-black border border-white/12 rounded-xl px-3.5 py-2.5 text-xs text-white focus:border-blue-500 focus:outline-none"
+        />
+        <button id="doubtAskBtn" type="button" class="px-4 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-xs font-bold text-white">
+          Clarify
+        </button>
+      </div>
+
+      <div id="doubtResultBox" class="p-4 rounded-xl bg-black border border-white/10 text-xs text-zinc-300 leading-relaxed min-h-[84px]">
+        Select any quick topic chip above or type a keyword from this chapter to get an instant CBSE marking-scheme explanation.
+      </div>
+    </div>
+  </div>
+
+  <footer class="border-t border-white/[0.08] py-4 px-4 text-center text-xs font-mono text-zinc-500">
+    THE SAARTHI MANTRA · Designed &amp; Engineered by <span class="text-zinc-200 font-semibold">Saksham Kumar</span>
+  </footer>
+
+  <script>
+    const DATA = ${safeJson};
+
+    let xp = 0;
+    let currentPart = 1;
+    const masteredSet = new Set();
+    const solvedSet = new Set();
+
+    function awardXp(pts) {
+      xp += pts;
+      document.getElementById('xpBadge').textContent = xp + ' XP';
+    }
+
+    // Populate Header
+    document.getElementById('modClassSubject').textContent = DATA.classAndSubject;
+    document.getElementById('modChapterTitle').textContent = DATA.chapterTitle;
+    document.getElementById('modSubtitle').textContent = DATA.chapterSubtitle;
+
+    // Scroll Progress Bar
+    window.addEventListener('scroll', () => {
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docHeight > 0 ? Math.min(100, Math.round((window.scrollY / docHeight) * 100)) : 0;
+      document.getElementById('scrollProgressBar').style.width = pct + '%';
+    });
+
+    // Keyword Highlight Toggle
+    const kwToggleBtn = document.getElementById('kwToggleBtn');
+    kwToggleBtn.addEventListener('click', () => {
+      document.body.classList.toggle('kw-on');
+      const active = document.body.classList.contains('kw-on');
+      kwToggleBtn.textContent = active ? 'Keywords: ON' : 'Keywords: OFF';
+    });
+
+    // 3-Part Lesson Navigation
+    const partBtns = document.querySelectorAll('.part-btn');
+    partBtns[0].textContent = DATA.part1Short;
+    partBtns[1].textContent = DATA.part2Short;
+    partBtns[2].textContent = DATA.part3Short;
+
+    function loadPart(num) {
+      currentPart = num;
+      window.speechSynthesis && window.speechSynthesis.cancel();
+      document.getElementById('listenBtn').textContent = '🔊 Listen (en-IN)';
+
+      partBtns.forEach((btn) => {
+        if (Number(btn.dataset.part) === num) {
+          btn.className = 'part-btn py-3 px-2 text-xs sm:text-sm font-bold text-center border-b-2 border-blue-500 text-white bg-white/[0.03] transition';
+        } else {
+          btn.className = 'part-btn py-3 px-2 text-xs sm:text-sm font-semibold text-center border-b-2 border-transparent text-zinc-500 hover:text-zinc-200 transition';
+        }
+      });
+
+      document.getElementById('partTitleEl').textContent = DATA['part' + num + 'Title'];
+      document.getElementById('partBodyEl').innerHTML = DATA['part' + num + 'BodyHtml'];
+
+      const masterBtn = document.getElementById('masterBtn');
+      if (masteredSet.has(num)) {
+        masterBtn.textContent = '✅ Mastered';
+        masterBtn.className = 'px-3 py-1.5 rounded-xl bg-emerald-600 text-white text-xs font-bold';
+      } else {
+        masterBtn.textContent = '✓ Mark Mastered (+20 XP)';
+        masterBtn.className = 'px-3 py-1.5 rounded-xl bg-emerald-500/10 hover:bg-emerald-500/20 border border-emerald-500/35 text-emerald-300 text-xs font-semibold transition';
+      }
+    }
+
+    partBtns.forEach((btn) => btn.addEventListener('click', () => loadPart(Number(btn.dataset.part))));
+
+    document.getElementById('masterBtn').addEventListener('click', () => {
+      if (!masteredSet.has(currentPart)) {
+        masteredSet.add(currentPart);
+        awardXp(20);
+        const pct = Math.round((masteredSet.size / 3) * 100);
+        document.getElementById('masteryBar').style.width = pct + '%';
+        document.getElementById('masteryCount').textContent = masteredSet.size + '/3';
+        loadPart(currentPart);
+      }
+    });
+
+    // Speech Synthesis Teleprompter (en-IN)
+    document.getElementById('listenBtn').addEventListener('click', () => {
+      if (!('speechSynthesis' in window)) return;
+      if (window.speechSynthesis.speaking) {
+        window.speechSynthesis.cancel();
+        document.getElementById('listenBtn').textContent = '🔊 Listen (en-IN)';
+        return;
+      }
+      const text = document.getElementById('partTitleEl').textContent + '. ' + document.getElementById('partBodyEl').innerText;
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = 'en-IN';
+      utter.rate = 0.97;
+      utter.onend = () => {
+        document.getElementById('listenBtn').textContent = '🔊 Listen (en-IN)';
+      };
+      document.getElementById('listenBtn').textContent = '⏹ Stop Audio';
+      window.speechSynthesis.speak(utter);
+    });
+
+    // 3D Concept Flashcards
+    const flashcardsWrap = document.getElementById('flashcardsWrap');
+    (DATA.flashcards || []).forEach((fc) => {
+      const cardEl = document.createElement('div');
+      cardEl.className = 'flip-stage h-48 cursor-pointer';
+      cardEl.innerHTML = \`
+        <div class="flip-card w-full h-full">
+          <div class="flip-inner">
+            <div class="flip-face obsidian-panel rounded-2xl p-4 flex flex-col justify-between border border-white/10">
+              <span class="text-[10px] font-mono uppercase tracking-wider text-rose-500 font-bold">\${fc.frontTag}</span>
+              <p class="text-sm font-bold text-white leading-snug">\${fc.frontQuestion}</p>
+              <span class="text-[11px] font-mono text-blue-400">Tap to flip ↻</span>
+            </div>
+            <div class="flip-face flip-back rounded-2xl p-4 flex flex-col justify-between bg-[#09090b] border border-emerald-500/40">
+              <span class="text-[10px] font-mono uppercase tracking-wider text-emerald-400 font-bold">CBSE Marking Scheme Answer</span>
+              <p class="text-xs sm:text-sm text-zinc-200 leading-relaxed overflow-y-auto">\${fc.backAnswer}</p>
+              <span class="text-[11px] font-mono text-zinc-500">Tap to return ↺</span>
+            </div>
+          </div>
+        </div>
+      \`;
+      cardEl.addEventListener('click', () => cardEl.querySelector('.flip-card').classList.toggle('is-flipped'));
+      flashcardsWrap.appendChild(cardEl);
+    });
+
+    // 4-Division Practice Arena
+    const divBtns = document.querySelectorAll('.div-btn');
+    const divBodyWrap = document.getElementById('divBodyWrap');
+
+    function buildChoiceQuestion(item, key, pts) {
+      const box = document.createElement('div');
+      box.className = 'p-4 rounded-xl bg-black border border-white/10 space-y-3';
+      box.innerHTML = \`
+        <p class="text-sm font-semibold text-white">\${item.question}</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 opts"></div>
+        <div class="exp hidden p-3 rounded-lg bg-[#09090b] border border-blue-500/30 text-xs text-blue-200">\${item.explanation}</div>
+      \`;
+      const opts = box.querySelector('.opts');
+      const exp = box.querySelector('.exp');
+
+      item.options.forEach((optText, idx) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'text-left px-3 py-2.5 rounded-lg bg-[#09090b] hover:bg-zinc-900 border border-white/10 text-xs text-zinc-200 transition';
+        b.textContent = String.fromCharCode(65 + idx) + '. ' + optText;
+        b.addEventListener('click', () => {
+          if (solvedSet.has(key)) return;
+          solvedSet.add(key);
+          exp.classList.remove('hidden');
+          opts.querySelectorAll('button').forEach((btn, i) => {
+            if (i === item.correctIdx) {
+              btn.className = 'text-left px-3 py-2.5 rounded-lg bg-emerald-500/20 border border-emerald-500 text-xs text-emerald-200 font-bold';
+            } else if (i === idx) {
+              btn.className = 'text-left px-3 py-2.5 rounded-lg bg-rose-500/20 border border-rose-500 text-xs text-rose-200';
+            }
+          });
+          if (idx === item.correctIdx) awardXp(pts);
+        });
+        opts.appendChild(b);
+      });
+      return box;
+    }
+
+    function loadDivision(divNum) {
+      divBtns.forEach((b) => {
+        if (Number(b.dataset.div) === divNum) {
+          b.className = 'div-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-blue-600 text-white';
+        } else {
+          b.className = 'div-btn px-3 py-1.5 rounded-xl text-xs font-semibold bg-black border border-white/10 text-zinc-300 hover:bg-zinc-900';
+        }
+      });
+
+      divBodyWrap.innerHTML = '';
+
+      if (divNum === 1) {
+        (DATA.mcqs || []).forEach((q, i) => divBodyWrap.appendChild(buildChoiceQuestion(q, 'd1-' + i, 10)));
+      } else if (divNum === 2) {
+        const arChoices = [
+          'Both A and R are true, and R is the correct explanation of A.',
+          'Both A and R are true, but R is NOT the correct explanation of A.',
+          'A is true, but R is false.',
+          'A is false, but R is true.'
+        ];
+        (DATA.assertionReason || []).forEach((ar, i) => {
+          divBodyWrap.appendChild(
+            buildChoiceQuestion(
+              {
+                question: 'Assertion (A): ' + ar.assertion + ' | Reason (R): ' + ar.reason,
+                options: arChoices,
+                correctIdx: ar.correctIdx,
+                explanation: ar.explanation
+              },
+              'd2-' + i,
+              15
+            )
+          );
+        });
+      } else if (divNum === 3) {
+        const pCard = document.createElement('div');
+        pCard.className = 'p-4 rounded-xl bg-black border border-blue-500/25 text-xs sm:text-sm text-zinc-200 leading-relaxed';
+        pCard.innerHTML = '<span class="text-[10px] font-mono uppercase tracking-wider text-blue-400 block mb-1">Competency Case Passage</span>' + (DATA.caseStudy?.passage || '');
+        divBodyWrap.appendChild(pCard);
+
+        (DATA.caseStudy?.questions || []).forEach((q, i) => divBodyWrap.appendChild(buildChoiceQuestion(q, 'd3-' + i, 15)));
+      } else if (divNum === 4) {
+        (DATA.pyqs || []).forEach((pyq, i) => {
+          const card = document.createElement('div');
+          card.className = 'p-4 rounded-xl bg-black border border-white/10 space-y-3';
+          card.innerHTML = \`
+            <div class="flex items-center justify-between">
+              <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-rose-500/15 text-rose-400 border border-rose-500/30">\${pyq.yearTag}</span>
+              <span class="text-[11px] font-mono text-amber-300">\${pyq.marks} Marks</span>
+            </div>
+            <p class="text-sm font-bold text-white">\${pyq.question}</p>
+            <textarea rows="3" placeholder="Type your board exam response to test against CBSE marking-scheme keywords..." class="pyq-ans w-full bg-[#09090b] border border-white/10 rounded-xl p-3 text-xs text-white focus:border-blue-500 focus:outline-none"></textarea>
+            <div class="flex flex-wrap gap-2">
+              <button type="button" class="grade-pyq px-4 py-2 rounded-xl bg-gradient-to-r from-blue-600 to-rose-600 text-xs font-bold text-white">Grade with AI Rubric (+25 XP)</button>
+              <button type="button" class="toggle-ms px-3.5 py-2 rounded-xl bg-zinc-900 border border-white/10 text-xs font-semibold text-zinc-200">Show Marking Scheme</button>
+            </div>
+            <div class="rubric-res hidden space-y-2 pt-2 border-t border-white/10"></div>
+            <div class="ms-box hidden p-3.5 rounded-xl bg-emerald-950/20 border border-emerald-500/30 text-xs text-zinc-200 whitespace-pre-line">
+              <strong class="text-emerald-400 block mb-1">Official CBSE Marking Scheme Answer:</strong>\${pyq.modelAnswer}
+            </div>
+          \`;
+          const ansEl = card.querySelector('.pyq-ans');
+          const resEl = card.querySelector('.rubric-res');
+          const msEl = card.querySelector('.ms-box');
+
+          card.querySelector('.toggle-ms').addEventListener('click', () => msEl.classList.toggle('hidden'));
+
+          card.querySelector('.grade-pyq').addEventListener('click', () => {
+            const txt = ansEl.value.toLowerCase();
+            const hits = (pyq.keywords || []).filter((k) => txt.includes(k.toLowerCase()));
+            const score = Math.min(pyq.marks, Math.round((hits.length / Math.max(1, pyq.keywords.length)) * pyq.marks * 1.3));
+            if (!solvedSet.has('d4-' + i) && txt.trim().length > 5) {
+              solvedSet.add('d4-' + i);
+              awardXp(25);
+            }
+            resEl.classList.remove('hidden');
+            msEl.classList.remove('hidden');
+            resEl.innerHTML = \`
+              <div class="flex items-center justify-between text-xs font-mono">
+                <span class="text-emerald-400 font-bold">Estimated Rubric Score: \${score} / \${pyq.marks}</span>
+                <span class="text-zinc-400">Keywords Matched: \${hits.length}/\${pyq.keywords.length}</span>
+              </div>
+            \`;
+          });
+          divBodyWrap.appendChild(card);
+        });
+      }
+    }
+
+    divBtns.forEach((b) => b.addEventListener('click', () => loadDivision(Number(b.dataset.div))));
+
+    // Saarthi Doubt Corner Drawer
+    const doubtBackdrop = document.getElementById('doubtSheetBackdrop');
+    const doubtInput = document.getElementById('doubtInput');
+    const doubtResultBox = document.getElementById('doubtResultBox');
+
+    function answerDoubt(qStr) {
+      const q = qStr.toLowerCase().trim();
+      if (!q) return;
+      const found = (DATA.doubtKb || []).find((entry) => entry.keys.some((k) => q.includes(k.toLowerCase())));
+      if (found) {
+        doubtResultBox.innerHTML = '<strong class="text-blue-400 block mb-1">Saarthi Clarifier:</strong>' + found.answer;
+      } else {
+        doubtResultBox.innerHTML = '<strong class="text-amber-300 block mb-1">Board Revision Tip:</strong>Check the highlighted CBSE keywords across Parts I–III for "' + qStr + '", paying special attention to formulas, sign conventions, and NCERT exceptions.';
+      }
+    }
+
+    (DATA.doubtChips || []).forEach((label) => {
+      const chip = document.createElement('button');
+      chip.type = 'button';
+      chip.className = 'px-2.5 py-1 rounded-lg bg-black hover:bg-zinc-900 border border-white/10 text-[11px] text-blue-300 transition';
+      chip.textContent = label;
+      chip.addEventListener('click', () => {
+        doubtInput.value = label;
+        answerDoubt(label);
+      });
+      document.getElementById('doubtChipsList').appendChild(chip);
+    });
+
+    document.getElementById('openDoubtDrawerBtn').addEventListener('click', () => doubtBackdrop.classList.remove('hidden'));
+    document.getElementById('closeDoubtDrawerBtn').addEventListener('click', () => doubtBackdrop.classList.add('hidden'));
+    document.getElementById('doubtAskBtn').addEventListener('click', () => answerDoubt(doubtInput.value));
+
+    // Boot
+    loadPart(1);
+    loadDivision(1);
+  <\/script>
+</body>
+</html>`;
+    }
+
+    // =========================================================================
+    // 9. GEMINI 2.5 FLASH GENERATION WITH MULTI-STAGE PROGRESS
+    // =========================================================================
+    async function handleGenerateModule() {
+      const apiKey = (localStorage.getItem(KEY_STORAGE) || '').trim();
+      if (!apiKey) {
+        apiModalBackdrop.classList.remove('hidden');
+        apiKeyInput.focus();
+        notify('Add your free Gemini API key first (or click Instant Demo Module).', 'error');
+        return;
+      }
+
+      const classTrack = document.getElementById('classSelect').value;
+      const subject = document.getElementById('subjectSelect').value;
+      const chapter = document.getElementById('chapterInput').value.trim();
+      const focus = document.getElementById('focusInput').value.trim();
+
+      if (!chapter) {
+        document.getElementById('chapterInput').focus();
+        notify('Please enter a Chapter Name.', 'error');
+        return;
+      }
+
+      const generateBtn = document.getElementById('generateBtn');
+      const generateBtnText = document.getElementById('generateBtnText');
+      const loadingStageBox = document.getElementById('loadingStageBox');
+      const loadingStageLabel = document.getElementById('loadingStageLabel');
+      const loadingPercentLabel = document.getElementById('loadingPercentLabel');
+      const loadingProgressBar = document.getElementById('loadingProgressBar');
+
+      generateBtn.disabled = true;
+      generateBtnText.textContent = 'Generating Module...';
+      loadingStageBox.classList.remove('hidden');
+
+      const stages = [
+        { pct: '22%', text: 'Structuring 3-Part NCERT & CBSE Board Notes...' },
+        { pct: '54%', text: 'Forging 3D Active Recall Flashcards & MCQs...' },
+        { pct: '82%', text: 'Compiling Competency Case Study & PYQ Rubric...' }
+      ];
+      let stageIdx = 0;
+      loadingStageLabel.textContent = stages[0].text;
+      loadingPercentLabel.textContent = stages[0].pct;
+      loadingProgressBar.style.width = stages[0].pct;
+
+      const stageTimer = setInterval(() => {
+        stageIdx = Math.min(stages.length - 1, stageIdx + 1);
+        loadingStageLabel.textContent = stages[stageIdx].text;
+        loadingPercentLabel.textContent = stages[stageIdx].pct;
+        loadingProgressBar.style.width = stages[stageIdx].pct;
+      }, 2400);
+
+      const prompt = `You are a master CBSE & JEE Senior Secondary Educator designing an interactive revision module for THE SAARTHI MANTRA.
+Generate comprehensive, exam-accurate, NCERT-aligned study content for:
+Class/Track: ${classTrack}
+Subject: ${subject}
+Chapter: ${chapter}
+${focus ? `Specific Syllabus Focus: ${focus}` : ''}
+
+Return ONLY valid JSON matching this exact structure:
+{
+  "classAndSubject": "${classTrack} · ${subject}",
+  "chapterTitle": "${chapter}",
+  "chapterSubtitle": "High-yield board revision summary",
+  "part1Short": "Part I · Short Topic",
+  "part1Title": "Full Heading for Part I",
+  "part1BodyHtml": "Clean dark-mode HTML using Tailwind classes (text-zinc-300, bg-black, border-white/10, tables, lists) and inline CBSE keyword highlights with <span class=\\"kw-blue\\">, <span class=\\"kw-rose\\">, <span class=\\"kw-emerald\\">, and <span class=\\"kw-amber\\">.",
+  "part2Short": "Part II · Short Topic",
+  "part2Title": "Full Heading for Part II",
+  "part2BodyHtml": "Clean dark-mode HTML notes with formulas, comparisons, and keyword highlight spans",
+  "part3Short": "Part III · Short Topic",
+  "part3Title": "Full Heading for Part III",
+  "part3BodyHtml": "Clean dark-mode HTML notes with board traps, exceptions, and keyword highlight spans",
+  "flashcards": [
+    { "frontTag": "Concept Tag", "frontQuestion": "Active recall question", "backAnswer": "Crisp CBSE marking-scheme answer" }
+  ],
+  "mcqs": [
+    { "question": "Board MCQ", "options": ["Opt A", "Opt B", "Opt C", "Opt D"], "correctIdx": 0, "explanation": "Clear concept explanation" }
+  ],
+  "assertionReason": [
+    { "assertion": "Assertion statement", "reason": "Reason statement", "correctIdx": 0, "explanation": "0=both true & R explains A, 1=both true & R does not explain A, 2=A true R false, 3=A false R true" }
+  ],
+  "caseStudy": {
+    "passage": "Competency-based CBSE case passage",
+    "questions": [
+      { "question": "Case question", "options": ["A", "B", "C", "D"], "correctIdx": 0, "explanation": "Explanation" }
+    ]
+  },
+  "pyqs": [
+    { "yearTag": "CBSE 2024", "marks": 3, "question": "Board Subjective PYQ", "keywords": ["kw1", "kw2", "kw3", "kw4"], "modelAnswer": "Step-by-step official marking scheme answer" }
+  ],
+  "doubtChips": ["Quick doubt 1", "Quick doubt 2", "Quick doubt 3", "Quick doubt 4"],
+  "doubtKb": [
+    { "keys": ["keyword1", "keyword2"], "answer": "Clear student-friendly explanation" }
+  ]
+}
+Ensure flashcards has 4 items, mcqs has 4 items, assertionReason has 2 items, caseStudy.questions has 3 items, and pyqs has 2 items.`;
+
+      try {
+        const res = await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'x-goog-api-key': apiKey
+          },
+          body: JSON.stringify({
+            contents: [{ parts: [{ text: prompt }] }],
+            generationConfig: {
+              responseMimeType: 'application/json',
+              temperature: 0.35
+            }
+          })
+        });
+
+        const data = await res.json();
+        if (!res.ok) {
+          throw new Error(data?.error?.message || `Gemini API Error (${res.status})`);
+        }
+
+        const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+        if (!rawText) {
+          throw new Error('Empty response returned by Gemini API.');
+        }
+
+        const cleaned = rawText.replace(/^```json\s*/i, '').replace(/```$/i, '').trim();
+        const parsedModule = JSON.parse(cleaned);
+
+        loadingStageLabel.textContent = 'Module forged! Opening full-screen preview...';
+        loadingPercentLabel.textContent = '100%';
+        loadingProgressBar.style.width = '100%';
+
+        saveChapterToHistory(parsedModule);
+        setTimeout(() => {
+          openPreviewStage(parsedModule);
+        }, 300);
+      } catch (err) {
+        console.error(err);
+        notify(err.message, 'error');
+      } finally {
+        clearInterval(stageTimer);
+        generateBtn.disabled = false;
+        generateBtnText.textContent = 'Generate Saarthi Module';
+        setTimeout(() => loadingStageBox.classList.add('hidden'), 600);
+      }
+    }
+
+    document.getElementById('generateBtn').addEventListener('click', handleGenerateModule);
+
+    document.getElementById('demoBtn').addEventListener('click', () => {
+      const demo = getOfflineDemoModule();
+      saveChapterToHistory(demo);
+      openPreviewStage(demo);
+      notify('Opened Electrostatics offline demo module.', 'success');
+    });
+
+    // Boot Studio
+    refreshApiKeyStatus();
+    renderHistoryDrawer();
+  </script>
+</body>
+</html>
