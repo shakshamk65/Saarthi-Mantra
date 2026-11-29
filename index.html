@@ -1602,7 +1602,7 @@ Return ONLY valid JSON matching this exact structure:
 Ensure flashcards has 4 items, mcqs has 4 items, assertionReason has 2 items, caseStudy.questions has 3 items, and pyqs has 2 items.`;
 
       try {
-        const res = await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent', {
+        const res = await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent', {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',
